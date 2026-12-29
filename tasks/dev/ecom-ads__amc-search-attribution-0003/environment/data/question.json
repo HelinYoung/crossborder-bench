@@ -1,0 +1,11 @@
+{
+  "source": "EcomBench",
+  "source_task_id": 51,
+  "category_zh": "营销策略",
+  "question": "为什么 AMC 的 First & Last Search Term 报表被认为比广告报表中的 ROAS 指标更具战略意义？",
+  "options": {
+    "A": "因为它能追踪 CPC 波动趋势",
+    "B": "因为它能识别首次触发“发现”的关键词，而不是仅看最后一次点击",
+    "C": "因为它能直接生成竞价建议，并优化出价"
+  }
+}

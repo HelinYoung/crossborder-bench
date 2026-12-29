@@ -1,0 +1,35 @@
+# harbor-canary GUID {{CANARY}}
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/data"]
+
+[task]
+name = "crossborder/{{TASK_ID}}"
+version = "1.0.0"
+authors = [{ name = "{{AUTHOR}}" }]
+keywords = ["{{CATEGORY}}"]
+
+[metadata]
+benchmark = "CrossBorderBench"
+task_id = "{{TASK_ID}}"
+split = "{{SPLIT}}"
+category = "{{CATEGORY}}"
+difficulty = "{{DIFFICULTY}}"
+tags = []
+verified = false
+source = "TODO"          # synthetic | real_workflow | adapted
+created_at = "{{DATE}}"
+data_snapshot = ""       # e.g. 2026-12-01; update when prices / rules / policies change
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
